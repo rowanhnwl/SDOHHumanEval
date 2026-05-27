@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SDOH Extraction Review Applet</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <h1>SDOH Extraction Review</h1>
+      <p>Review each sentence and mark each extraction as right or wrong.</p>
+    </header>
+
+    <section class="controls">
+      <label class="file-label">
+        Load JSON
+        <input id="fileInput" type="file" accept=".json,application/json" />
+      </label>
+      <button id="loadDefaultBtn" type="button">Load local batch1.json</button>
+      <button id="saveBtn" type="button" disabled>Export reviewed JSON</button>
+      <span id="statusText"></span>
+    </section>
+
+    <section id="navSection" class="nav hidden">
+      <button id="prevBtn" type="button">Previous</button>
+      <span id="indexText"></span>
+      <button id="nextBtn" type="button">Next</button>
+    </section>
+
+    <section id="recordSection" class="record hidden">
+      <div class="meta">
+        <div><strong>Sentence</strong></div>
+        <pre id="sentenceText"></pre>
+      </div>
+
+      <div id="predictionList" class="prediction-list"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
