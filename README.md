@@ -3,7 +3,7 @@
 ## Run
 
 1. Open `index.html` in a browser.
-2. Click `Load JSON` and choose a file (works even without a server).
+2. Click `Load JSON` and choose a file.
 3. Review entries and click `Export reviewed JSON`.
 
 ## Output format
